@@ -32,6 +32,6 @@ Contacto
 Ubicación: CABA, Buenos Aires, Argentina
 
 Email: pablodemartini@gmail.com
-Teléfono: +54 11-7821-6666
+
 
 © 2026 Pablo Hernán Demartini. Todos los derechos reservados.
